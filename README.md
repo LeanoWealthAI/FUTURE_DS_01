@@ -41,3 +41,58 @@ This repository contains my solutions to the three core data science tasks focus
 Each folder contains the relevant datasets, analysis code, and final reports. 
 - Clone this repository: `git clone https://github.com/[YOUR_USERNAME]/FUTURE_DS_01.git`
 - Review the `Analysis.ipynb` files for technical methodology.
+
+
+import streamlit as st
+
+st.set_page_config(page_title="Data Science Portfolio", layout="wide")
+
+st.title("Data Science & Analytics: Final Submission")
+st.markdown("---")
+
+# Navigation
+menu = ["Business Sales Performance", "Customer Retention & Churn", "Marketing Funnel"]
+choice = st.sidebar.selectbox("Navigate Tasks", menu)
+
+if choice == "Business Sales Performance":
+    st.header("Task 1: Business Sales Performance Analytics")
+    st.write("**Goal:** Analyze sales to identify trends and top-performing products.")
+    st.info("Skills: Business Analytics, KPI Analysis, Insight Generation")
+    # You would embed your visualizations here
+    st.write("### Insights & Recommendations")
+    st.text_area("Findings", "Summary of sales trends based on your analysis...")
+
+elif choice == "Customer Retention & Churn":
+    st.header("Task 2: Customer Retention & Churn Analysis")
+    st.write("**Goal:** Identify churn patterns and retention drivers.")
+    st.info("Skills: Cohort Analysis, Customer Lifetime Metrics")
+    # You would embed your churn charts here
+    st.write("### Insights & Recommendations")
+    st.text_area("Findings", "Summary of churn patterns...")
+
+elif choice == "Marketing Funnel":
+    st.header("Task 3: Marketing Funnel & Conversion Analysis")
+    st.write("**Goal:** Identify conversion drop-offs and improve performance.")
+    st.info("Skills: Funnel Analysis, Growth Analytics")
+    # You would embed your funnel charts here
+    st.write("### Insights & Recommendations")
+    st.text_area("Findings", "Summary of conversion bottlenecks...")
+
+
+/final_submission_future_ds_01/
+├── app.py              # The Streamlit dashboard code
+├── requirements.txt    # List of libraries (e.g., pandas, streamlit, plotly)
+├── /notebooks/         # Your .ipynb files used for analysis
+├── /data/              # Your original CSV/Excel datasets
+└── /assets/            # Your generated images or exported charts
+
+streamlit
+pandas
+matplotlib
+plotly
+
+pip install -r requirements.txt
+
+Run  the  dashboard:
+` ` `bash
+streamlit  run app . py
